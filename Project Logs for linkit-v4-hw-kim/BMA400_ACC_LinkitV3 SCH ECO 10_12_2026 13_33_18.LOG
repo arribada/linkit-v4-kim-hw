@@ -1,0 +1,3 @@
+Replace Part C1 GRM033Z71C104KE14D in C:\Users\fourn\Altium\AD25\Projects\Arribada\hardware-lib\DeviceSheets\SENSORS\BMA400_ACC_LinkitV3.SchDoc with GRM033Z71C104KE14D from stm32wl-dev.SchLib
+Replace Part C2 GRM033Z71C104KE14D in C:\Users\fourn\Altium\AD25\Projects\Arribada\hardware-lib\DeviceSheets\SENSORS\BMA400_ACC_LinkitV3.SchDoc with GRM033Z71C104KE14D from stm32wl-dev.SchLib
+Replace Part U1 BMA400 in C:\Users\fourn\Altium\AD25\Projects\Arribada\hardware-lib\DeviceSheets\SENSORS\BMA400_ACC_LinkitV3.SchDoc with BMA400 from Linkit_V3.SCHLIB
