@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=GND Pin=FB1-2
+Removed Member From Class: ClassName=Sensors Member=FB1
+Removed Member From Class: ClassName=C14_Nets Member=AGND
+Removed Member From Class: ClassName=C15_Nets Member=AGND
+Removed Member From Class: ClassName=C16_Nets Member=AGND
+Removed Member From Class: ClassName=C57_Nets Member=AGND
+Removed Member From Class: ClassName=Sensors_Nets Member=AGND
+Added Pin To Net: NetName=GND Pin=C14-2
+Added Pin To Net: NetName=GND Pin=C15-2
+Added Pin To Net: NetName=GND Pin=C16-2
+Added Pin To Net: NetName=GND Pin=C57-2
+Added Member To Class: ClassName=C14_Nets Member=Wire GND
+Added Member To Class: ClassName=C15_Nets Member=Wire GND
+Added Member To Class: ClassName=C16_Nets Member=Wire GND
+Added Member To Class: ClassName=C57_Nets Member=Wire GND

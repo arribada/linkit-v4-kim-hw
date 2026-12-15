@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=GND Pin=J5-S
+Added Component: Designator=R65(RESC1005X40N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "CRCW04020000Z0EEHP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/crcw04020000z0eehp/vishay?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "http://www.vishay.com/docs/20035/dcrcwe3.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.4mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Vishay"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CRCW04020000Z0EEHP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "71-CRCW04020000Z0EEH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/CRCW04020000Z0EEHP?qs=Imq1NPwxi74NTc567q7flQ%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin J5-2
+Added Pin To Net: NetName=NetQ3_1 Pin=R65-1
+Added Pin To Net: NetName=REED_MCU Pin=R65-2
+Added Class: Name=R65_Nets
+Added Member To Class: ClassName=Power Member=Component R65 (R51) CRCW04020000Z0EEHP

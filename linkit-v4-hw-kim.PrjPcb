@@ -288,12 +288,97 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=PENQTUUF
 
+[Document15]
+DocumentPath=BMA400_ACC_LinkitV3.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=10
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=HEQJOKLO
+
+[Document16]
+DocumentPath=SAM-M10Q.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=11
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=EZKDKXIE
+
+[Document17]
+DocumentPath=TPS63901_BuckBoost_lowIq_3V3&2V3_400mA.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=12
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=WUWWMZKD
+
+[Document18]
+DocumentPath=BQ51003YFPT_WirelessCharger_2.5W.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=13
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=YNZGOHYZ
+
+[Document19]
+DocumentPath=linkit-v4-1.0.PcbDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=ZZLFGHJP
+
 [ProjectVariant1]
 UniqueId=d7665504-6e05-4cd2-9241-623707cce4a7
 Description=linkit-v4-hw-kim
 AllowFabrication=0
 ParameterCount=0
-VariationCount=31
+VariationCount=30
 Variation1=Designator=C49|UniqueId=\BDKYNOJZ\VNAPLJUM\DFSKQETU|Kind=1|AlternatePart=
 Variation2=Designator=C47|UniqueId=\BDKYNOJZ\VNAPLJUM\RQYCEWYA|Kind=1|AlternatePart=
 Variation3=Designator=L3|UniqueId=\BDKYNOJZ\VNAPLJUM\NYNTRLFJ|Kind=2|AlternatePart=10nH|AltLibLink_LibIdentifierKind=Library Full Path|AltLibLink_LibraryIdentifier=C:\Users\fourn\Altium\AD25\Projects\Arribada\hardware-lib\Libraries\stm32wl-dev.SchLib|AltLibLink_SymbolReference=|AltLibLink_DesignItemID=LQW18AN10NG80D|AltLibLink_UseLibraryName=True|AltLibLink_SourceLibraryName=stm32wl-dev.SchLib|AltLibLink_UseDBTableName=False|AltLibLink_DatabaseTableName=|AltLibLink_VaultGUID=|AltLibLink_ItemGUID=|AltLibLink_RevisionGUID=|AltLibLink_Footprint=LQW18AN10NG80D|AltLibLink_IsSameFootprint=True
@@ -450,11 +535,10 @@ Variation23=Designator=R1|UniqueId=\BDKYNOJZ\LITOREJZ|Kind=1|AlternatePart=
 Variation24=Designator=R2|UniqueId=\BDKYNOJZ\IVFBFJFR|Kind=1|AlternatePart=
 Variation25=Designator=J12|UniqueId=\BDKYNOJZ\VNAPLJUM\JHCFWKOO|Kind=1|AlternatePart=
 Variation26=Designator=J14|UniqueId=\BDKYNOJZ\NSSIKPVD\LGZLYVWJ|Kind=1|AlternatePart=
-Variation27=Designator=C50|UniqueId=\BDKYNOJZ\VNAPLJUM\JWKDITJY\DEPHAWEM\MXUZEASY|Kind=1|AlternatePart=
-Variation28=Designator=R8|UniqueId=\BDKYNOJZ\OXHHQPKW\QULOTVRK|Kind=1|AlternatePart=
-Variation29=Designator=D1|UniqueId=\BDKYNOJZ\OXHHQPKW\UNCJCAHU|Kind=1|AlternatePart=
-Variation30=Designator=Q3|UniqueId=\BDKYNOJZ\OXHHQPKW\JSSWWAVM|Kind=1|AlternatePart=
-Variation31=Designator=C41|UniqueId=\BDKYNOJZ\OXHHQPKW\QBPWACNX|Kind=1|AlternatePart=
+Variation27=Designator=D1|UniqueId=\BDKYNOJZ\OXHHQPKW\UNCJCAHU|Kind=1|AlternatePart=
+Variation28=Designator=Q3|UniqueId=\BDKYNOJZ\OXHHQPKW\JSSWWAVM|Kind=1|AlternatePart=
+Variation29=Designator=C41|UniqueId=\BDKYNOJZ\OXHHQPKW\QBPWACNX|Kind=1|AlternatePart=
+Variation30=Designator=R?|UniqueId=\BDKYNOJZ\OXHHQPKW\NMKLFOBK|Kind=1|AlternatePart=
 ParamVariationCount=65
 
 [GeneratedDocument1]
@@ -466,254 +550,258 @@ DocumentPath=Project Outputs for linkit-v4-hw\Design Rule Check - linkit-v4-0.ht
 DItemRevisionGUID=
 
 [GeneratedDocument3]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX1
+DocumentPath=Project Outputs for linkit-v4-hw-kim\Design Rule Check - linkit-v4-1.html
 DItemRevisionGUID=
 
 [GeneratedDocument4]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX2
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX1
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX3
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX2
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX4
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX3
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX5
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX4
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX6
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX5
 DItemRevisionGUID=
 
 [GeneratedDocument9]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX7
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX6
 DItemRevisionGUID=
 
 [GeneratedDocument10]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX8
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX7
 DItemRevisionGUID=
 
 [GeneratedDocument11]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX9
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX8
 DItemRevisionGUID=
 
 [GeneratedDocument12]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX10
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX9
 DItemRevisionGUID=
 
 [GeneratedDocument13]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX11
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX10
 DItemRevisionGUID=
 
 [GeneratedDocument14]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TXT
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TX11
 DItemRevisionGUID=
 
 [GeneratedDocument15]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-SlotHoles.TXT
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-RoundHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument16]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly.DRR
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly-SlotHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument17]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.EXTREP
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument18]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.G1
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument19]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.G2
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.G1
 DItemRevisionGUID=
 
 [GeneratedDocument20]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GBL
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.G2
 DItemRevisionGUID=
 
 [GeneratedDocument21]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GBO
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GBL
 DItemRevisionGUID=
 
 [GeneratedDocument22]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GBP
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GBO
 DItemRevisionGUID=
 
 [GeneratedDocument23]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GBS
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GBP
 DItemRevisionGUID=
 
 [GeneratedDocument24]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD1
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GBS
 DItemRevisionGUID=
 
 [GeneratedDocument25]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD2
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD1
 DItemRevisionGUID=
 
 [GeneratedDocument26]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD3
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD2
 DItemRevisionGUID=
 
 [GeneratedDocument27]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD4
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD3
 DItemRevisionGUID=
 
 [GeneratedDocument28]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD5
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD4
 DItemRevisionGUID=
 
 [GeneratedDocument29]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD6
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD5
 DItemRevisionGUID=
 
 [GeneratedDocument30]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD7
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD6
 DItemRevisionGUID=
 
 [GeneratedDocument31]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD8
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD7
 DItemRevisionGUID=
 
 [GeneratedDocument32]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD9
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD8
 DItemRevisionGUID=
 
 [GeneratedDocument33]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD10
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD9
 DItemRevisionGUID=
 
 [GeneratedDocument34]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD11
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD10
 DItemRevisionGUID=
 
 [GeneratedDocument35]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD12
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD11
 DItemRevisionGUID=
 
 [GeneratedDocument36]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG1
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GD12
 DItemRevisionGUID=
 
 [GeneratedDocument37]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG2
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG1
 DItemRevisionGUID=
 
 [GeneratedDocument38]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG3
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG2
 DItemRevisionGUID=
 
 [GeneratedDocument39]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG4
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG3
 DItemRevisionGUID=
 
 [GeneratedDocument40]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG5
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG4
 DItemRevisionGUID=
 
 [GeneratedDocument41]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG6
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG5
 DItemRevisionGUID=
 
 [GeneratedDocument42]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG7
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG6
 DItemRevisionGUID=
 
 [GeneratedDocument43]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG8
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG7
 DItemRevisionGUID=
 
 [GeneratedDocument44]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG9
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG8
 DItemRevisionGUID=
 
 [GeneratedDocument45]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG10
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG9
 DItemRevisionGUID=
 
 [GeneratedDocument46]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG11
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG10
 DItemRevisionGUID=
 
 [GeneratedDocument47]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG12
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG11
 DItemRevisionGUID=
 
 [GeneratedDocument48]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GKO
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GG12
 DItemRevisionGUID=
 
 [GeneratedDocument49]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GM
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GKO
 DItemRevisionGUID=
 
 [GeneratedDocument50]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GP1
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GM
 DItemRevisionGUID=
 
 [GeneratedDocument51]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GP2
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GP1
 DItemRevisionGUID=
 
 [GeneratedDocument52]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GPB
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GP2
 DItemRevisionGUID=
 
 [GeneratedDocument53]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GPT
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GPB
 DItemRevisionGUID=
 
 [GeneratedDocument54]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GTL
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GPT
 DItemRevisionGUID=
 
 [GeneratedDocument55]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GTO
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GTL
 DItemRevisionGUID=
 
 [GeneratedDocument56]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GTP
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GTO
 DItemRevisionGUID=
 
 [GeneratedDocument57]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GTS
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GTP
 DItemRevisionGUID=
 
 [GeneratedDocument58]
-DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly.LDP
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.GTS
 DItemRevisionGUID=
 
 [GeneratedDocument59]
-DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.REP
+DocumentPath=Project Outputs for linkit-v4-hw\NC Drill\linkit-v4-0.3_6layers_kimonly.LDP
 DItemRevisionGUID=
 
 [GeneratedDocument60]
-DocumentPath=Project Outputs for linkit-v4-hw\Report Board Stack\linkit-v4-0.3_6layers_kimonly.xls
+DocumentPath=Project Outputs for linkit-v4-hw\Gerber\linkit-v4-0.3_6layers_kimonly.REP
 DItemRevisionGUID=
 
 [GeneratedDocument61]
-DocumentPath=Project Outputs for linkit-v4-hw\linkit-v4-hw.nsx
+DocumentPath=Project Outputs for linkit-v4-hw\Report Board Stack\linkit-v4-0.3_6layers_kimonly.xls
 DItemRevisionGUID=
 
 [GeneratedDocument62]
-DocumentPath=Simulation\linkit-v4-hw.sdf
+DocumentPath=Project Outputs for linkit-v4-hw\linkit-v4-hw.nsx
 DItemRevisionGUID=
 
 [GeneratedDocument63]
-DocumentPath=Project Outputs for linkit-v4-hw\Pick Place\Pick Place for linkit-v4-0.3_6layers_kimonly.txt
+DocumentPath=Simulation\linkit-v4-hw.sdf
 DItemRevisionGUID=
 
 [GeneratedDocument64]
-DocumentPath=..\..\..\..\..\AppData\Local\Temp\Qjz72EB.xls
+DocumentPath=Project Outputs for linkit-v4-hw\Pick Place\Pick Place for linkit-v4-0.3_6layers_kimonly.txt
 DItemRevisionGUID=
 
 [GeneratedDocument65]
+DocumentPath=..\..\..\..\..\AppData\Local\Temp\Qjz72EB.xls
+DItemRevisionGUID=
+
+[GeneratedDocument66]
 DocumentPath=..\..\..\..\..\AppData\Local\Temp\Qjz465C.xls
 DItemRevisionGUID=
 
@@ -732,34 +820,6 @@ Value=2
 [Parameter4]
 Name=Board_Reference
 Value=linkit-v4
-
-[DeviceSheet1]
-DocumentPath=..\hardware-lib\DeviceSheets\Power\BQ51003YFPT_WirelessCharger_2.5W.SchDoc
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-GenerateClassCluster=0
-
-[DeviceSheet2]
-DocumentPath=..\hardware-lib\DeviceSheets\SENSORS\BMA400_ACC_LinkitV3.SchDoc
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-GenerateClassCluster=0
-
-[DeviceSheet3]
-DocumentPath=..\hardware-lib\DeviceSheets\GPS\SAM-M10Q.SchDoc
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-GenerateClassCluster=0
-
-[DeviceSheet4]
-DocumentPath=..\hardware-lib\DeviceSheets\Power\TPS63901_BuckBoost_lowIq_3V3&2V3_400mA.SchDoc
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-GenerateClassCluster=0
 
 [Configuration1]
 Name=Sources

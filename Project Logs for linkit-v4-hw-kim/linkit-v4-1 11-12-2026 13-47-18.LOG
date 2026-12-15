@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=VSAT Pin=O10-1
+Removed Pin From Net: NetName=VSYS Pin=O10-3
+Removed Pin From Net: NetName=VSAT Pin=O15-1
+Removed Pin From Net: NetName=VSYS Pin=O15-3
+Removed Member From Class: ClassName=KIM2 Member=O10
+Removed Member From Class: ClassName=Satellite Member=O15
+Removed Member From Class: ClassName=J12_Nets Member=NetJ12_1
+Removed Member From Class: ClassName=Satellite_Nets Member=NetJ12_1
+Removed Member From Class: ClassName=R48_Nets Member=NetO10_2
+Added Pin To Net: NetName=VSAT Pin=J12-1
+Added Pin To Net: NetName=VSAT Pin=R48-2
+Added Member To Class: ClassName=Satellite Member=Component L3 (L2) LQW18AN18NG8ZD
+Added Member To Class: ClassName=J12_Nets Member=Wire VSAT
+Added Member To Class: ClassName=R48_Nets Member=Wire VSAT

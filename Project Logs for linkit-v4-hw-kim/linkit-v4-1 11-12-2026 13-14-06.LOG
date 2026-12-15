@@ -1,0 +1,643 @@
+Removed Pin From Net: NetName=VBAT Pin=C1-1
+Removed Pin From Net: NetName=VBAT Pin=C41-1
+Removed Pin From Net: NetName=PGND1 Pin=C41-2
+Removed Pin From Net: NetName=VSYS Pin=C42-1
+Removed Pin From Net: NetName=PGND1 Pin=C42-2
+Removed Pin From Net: NetName=VBAT Pin=C50-1
+Removed Pin From Net: NetName=GND Pin=C50-2
+Removed Pin From Net: NetName=VBAT Pin=C51-1
+Removed Pin From Net: NetName=VBAT Pin=C52-2
+Removed Pin From Net: NetName=VSAT Pin=C54-2
+Removed Pin From Net: NetName=VSAT Pin=C55-2
+Removed Pin From Net: NetName=GND Pin=FB3-2
+Removed Pin From Net: NetName=VSYS Pin=J8-1
+Removed Pin From Net: NetName=EXT_SCL Pin=J8-2
+Removed Pin From Net: NetName=EXT_SDA Pin=J8-3
+Removed Pin From Net: NetName=GND Pin=J8-4
+Removed Pin From Net: NetName=SAT_ANTENNA Pin=L3-1
+Removed Pin From Net: NetName=NetC49_2 Pin=L3-2
+Removed Pin From Net: NetName=VBAT Pin=L5-1
+Removed Pin From Net: NetName=VSAT Pin=O10-2
+Removed Pin From Net: NetName=SAT_EN Pin=O12-2
+Removed Pin From Net: NetName=NetJ12_1 Pin=O15-1
+Removed Pin From Net: NetName=VSAT Pin=O15-2
+Removed Pin From Net: NetName=VBAT Pin=Q3-2
+Removed Pin From Net: NetName=VBAT_SENSE Pin=R6-1
+Removed Pin From Net: NetName=GND Pin=R6-2
+Removed Pin From Net: NetName=GND Pin=R8-1
+Removed Pin From Net: NetName=VSYS_EN Pin=R8-2
+Removed Pin From Net: NetName=VBAT Pin=SW1-1
+Removed Pin From Net: NetName=VBAT Pin=U14-A1
+Removed Pin From Net: NetName=VSAT Pin=U14-B2
+Removed Pin From Net: NetName=SAT_EN Pin=U14-C1
+Removed Member From Class: ClassName=TPS63901 3V3&2V3 Member=C41
+Removed Member From Class: ClassName=TPS63901 3V3&2V3 Member=C42
+Removed Member From Class: ClassName=U14_Nets Member=NetL5_2
+Removed Member From Class: ClassName=O10_Nets Member=NetO10_1
+Removed Member From Class: ClassName=R48_Nets Member=NetO10_1
+Removed Member From Class: ClassName=O12_Nets Member=NetO12_1
+Removed Member From Class: ClassName=U11_Nets Member=NetO12_1
+Removed Member From Class: ClassName=R50_Nets Member=NetR50_1
+Removed Member From Class: ClassName=U14_Nets Member=NetR50_1
+Removed Member From Class: ClassName=C52_Nets Member=PGND2
+Removed Member From Class: ClassName=C53_Nets Member=PGND2
+Removed Member From Class: ClassName=R50_Nets Member=PGND2
+Removed Member From Class: ClassName=U14_Nets Member=PGND2
+Removed Member From Class: ClassName=C1_Nets Member=VBAT
+Removed Member From Class: ClassName=C52_Nets Member=VBAT
+Removed Member From Class: ClassName=Q3_Nets Member=VBAT
+Removed Member From Class: ClassName=SW1_Nets Member=VBAT
+Change Component Footprint: Designator=C50 Old Footprint=7343-31 New Footprint=GRM18x
+Change Component Footprint: Designator=C52 Old Footprint=CAPC1005X70N New Footprint=0402
+Change Component Footprint: Designator=C53 Old Footprint=CAPC1005X70N New Footprint=GRM18x
+Change Component Footprint: Designator=C51 Old Footprint=CAPC1608X90N New Footprint=GRM18x
+Change Component Footprint: Designator=C42 Old Footprint=GRM18x New Footprint=CAPC1608X90N
+Change Component Footprint: Designator=D9 Old Footprint=PESD5V0S1BL315 New Footprint=SOD882
+Change Component Footprint: Designator=D10 Old Footprint=PESD5V0S1BL315 New Footprint=SOD882
+Change Component Footprint: Designator=R7 Old Footprint=RES0402L New Footprint=RES 0402_1005
+Change Component Footprint: Designator=R8 Old Footprint=RES0402L New Footprint=RESC0603X26N
+Change Component Footprint: Designator=R9 Old Footprint=RES0402L New Footprint=RESC0603X26N
+Change Component Footprint: Designator=R47 Old Footprint=RESC0603X28N New Footprint=RESC0603X26N
+Change Component Footprint: Designator=R50 Old Footprint=RESC1005X40N New Footprint=ERJPA2_(0402)
+Change Component Footprint: Designator=R5 Old Footprint=RESC2012X60N New Footprint=ERA3AEB101V
+Change Component Footprint: Designator=R6 Old Footprint=RESC3216X55N New Footprint=ERA3AEB101V
+Change Component Comment : Designator=R7 Old Comment=10M 0402 1% New Comment=220 kOhms
+Change Component Comment : Designator=R8 Old Comment=10M 0402 1% New Comment=RC0201FR-7D1ML
+Change Component Comment : Designator=R9 Old Comment=10M 0402 1% New Comment=RC0201FR-0710ML
+Change Component Comment : Designator=R47 Old Comment=CRCW02012K74FNED New Comment=RC0201FR-070RL
+Change Component Comment : Designator=R50 Old Comment=CRCW040249K9FKED New Comment=ERJ-PA2F1003X
+Change Component Comment : Designator=C50 Old Comment=DNM New Comment=GRM188R61A226ME15D
+Change Component Comment : Designator=C52 Old Comment=GRM155R61A225ME95D New Comment=GRM155R71C104KA88D
+Change Component Comment : Designator=C53 Old Comment=GRM155R61A225ME95D New Comment=GRM188R61A226ME15D
+Change Component Comment : Designator=C41 Old Comment=GRM188R61A106MAALJ New Comment=GCM188R71C105KA64D
+Change Component Comment : Designator=C42 Old Comment=GRM188R61A226ME15D New Comment=GRM188R61A106MAALJ
+Change Component Comment : Designator=C51 Old Comment=GRM188Z71A475ME15D New Comment=GRM188R61A226ME15D
+Change Component Comment : Designator=L3 Old Comment=Replace by 0R 0603 New Comment=LQW18AN18NG8ZD
+Change Component Comment : Designator=R6 Old Comment=RGV3216P-3004-B-T1 New Comment=ERA-3AEB304V
+Change Component Comment : Designator=R5 Old Comment=RT0805BRD071M33L New Comment=ERA-3AEB124V
+Change component parameters: Designator = "L3" ("L2"); Footprint = "LQW18AN10NG80D"; UniqueID = "\BDKYNOJZ\VNAPLJUM\NYNTRLFJ" ("\BDKYNOJZ\VNAPLJUM\NYNTRLFJ")
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Mouser"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "81-LQW18AN18NG8ZD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "18nH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Imperial)"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Metric)"; Value = "1608"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category 1"; Value = "Fixed Inductors"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "http://www.mouser.com/ds/2/281/murata_inductors-1115352.pdf?src-supplier=Mouser"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.mouser.com/ds/2/281/murata_inductors-1115352.pdf?src-supplier=Mouser"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "https://search.murata.co.jp/Ceramy/image/img/P02/JELF243A-0102.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://search.murata.co.jp/Ceramy/image/img/P02/JELF243A-0102.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "http://www.murata.com/~/media/webrenewal/support/library/catalog/products/inductor/chip/o05e.ashx?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.murata.com/~/media/webrenewal/support/library/catalog/products/inductor/chip/o05e.ashx?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-142542380.pdf?src-supplier=Ciiva+Crawler"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-142542380.pdf?src-supplier=Ciiva+Crawler"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-141294525.pdf?src-supplier=Ciiva+Crawler"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-141294525.pdf?src-supplier=Ciiva+Crawler"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6Description"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-140717668.pdf?src-supplier=Ciiva+Crawler"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6URL"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-140717668.pdf?src-supplier=Ciiva+Crawler"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7Description"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-138758702.pdf?src-supplier=Ciiva+Crawler"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7URL"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-138758702.pdf?src-supplier=Ciiva+Crawler"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink8Description"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-145452284.pdf?src-supplier=Geoflip"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink8URL"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-145452284.pdf?src-supplier=Geoflip"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink9Description"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-142046197.pdf?src-supplier=Arrow.cn"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink9URL"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-142046197.pdf?src-supplier=Arrow.cn"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink10Description"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-141404629.pdf?src-supplier=TME"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink10URL"; Value = "https://datasheet.octopart.com/LQW18AN10NG80D-Murata-datasheet-141404629.pdf?src-supplier=TME"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Core Material"; Value = "Ferrite"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Current Rating"; Value = "1.6A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DC Resistance (DCR)"; Value = "52mR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Description 1"; Value = "Wirewound Inductor, 10 nH, 52 Milliohm, ± 2%, 4.75 GHz, 1.6 A, 0603 [1608 Metric]"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.9mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height - Seated (Max)"; Value = "0.039inch"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Inductance"; Value = "10nH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = "0.065inch"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer 1"; Value = "Murata"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number 1"; Value = "LQW18AN10NG80D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max DC Current"; Value = "1.6A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package Quantity"; Value = "4000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=0,21, 10=0,191, 25=0,1696, 50=0,1442, 100=0,1273, 250=0,11664, 500=0,10604, 1000=0,08908 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Q Factor"; Value = "38"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Self Resonant Frequency"; Value = "4.75GHz"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "LQW18"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Shielding"; Value = "Unshielded"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "25557"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "490-17899-1-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "SMD/SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Test Frequency"; Value = "100MHz"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "2%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10nH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Weight"; Value = "7.1E-05oz"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Width"; Value = "0.99mm"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C41" ("C26"); Footprint = "CAPC1608X90N"; UniqueID = "\BDKYNOJZ\OXHHQPKW\QBPWACNX" ("\BDKYNOJZ\OXHHQPKW\QBPWACNX")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "GCM188R71C105KA64D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/gcm188r71c105ka64d/murata-manufacturing?region=nac"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71C105KA64-04A.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.9mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "GCM188R71C105KA64D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "81-GCM188R71C105K64D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GCM188R71C105KA64D?qs=bQrJpfqjX%252BKtVgLYIBGvIg%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C42" ("C2"); Footprint = "GRM18x"; UniqueID = "\BDKYNOJZ\FXFHETPW\THXWWEXP\JDNCCVPG" ("\BDKYNOJZ\FXFHETPW\THXWWEXP\JDNCCVPG")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "GRM188R61A106MAALJ"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/grm188r61a106maalj/murata-manufacturing"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "https://psearch.en.murata.com/capacitor/product/GRM188R61A106MAAL%23.html"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.9mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "GRM188R61A106MAALJ"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "81-GRM188R61A106MALJ"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GRM188R61A106MAALJ?qs=hNud%2FORuBR0Lq8imX%2F1lYQ%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C53" ("C31"); Footprint = "CAPC1005X70N"; UniqueID = "\BDKYNOJZ\VNAPLJUM\JWKDITJY\NIMVTVNS" ("\BDKYNOJZ\VNAPLJUM\JWKDITJY\NIMVTVNS")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/grm188r61a226me15d/murata-manufacturing?region=nac"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61A226ME15-02A.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.8mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "81-GRM188R61A226ME5D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GRM188R61A226ME15D?qs=eeBpzGFlv%252B8DV%2FrilzyhAw%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R6" ("R6"); Footprint = "RESC3216X55N"; UniqueID = "\BDKYNOJZ\UOOYNJCV" ("\BDKYNOJZ\UOOYNJCV")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "ERA-3AEB304V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/era-3aeb304v/panasonic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.55mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Panasonic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ERA-3AEB304V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "667-ERA-3AEB304V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB304V?qs=bHJq1HQHzUhRm5RFyWc5EQ%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "300kR"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R50" ("R6"); Footprint = "RESC1005X40N"; UniqueID = "\BDKYNOJZ\FXFHETPW\THXWWEXP\RBKIUYAA" ("\BDKYNOJZ\FXFHETPW\THXWWEXP\RBKIUYAA")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "http://industrial.panasonic.com/cdbs/www-data/pdf/RDO0000/AOA0000C331.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.4mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Panasonic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ERJ-PA2F1003X"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "667-ERJ-PA2F1003X"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Panasonic/ERJ-PA2F1003X?qs=h9NfwcE6J0KLQ3ykWSuIfQ%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100KR"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R47" ("R3"); Footprint = "RESC0603X28N"; UniqueID = "\BDKYNOJZ\OXHHQPKW\CKMXFXTJ\QNJORDVC" ("\BDKYNOJZ\OXHHQPKW\CKMXFXTJ\QNJORDVC")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "RC0201FR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/rc0201fr-070rl/yageo?region=nac"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "http://www.yageo.com/documents/recent/PYu-RC0201_51_RoHS_L_8.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.26mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "KEMET"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0201FR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "603-RC0201FR-070RL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/YAGEO/RC0201FR-070RL?qs=LWWr1WFOkdETHfAClQk8Xg%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "0R"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C51" ("C29"); Footprint = "CAPC1608X90N"; UniqueID = "\BDKYNOJZ\VNAPLJUM\JWKDITJY\NWTDBGAY\HGRQFDCD" ("\BDKYNOJZ\VNAPLJUM\JWKDITJY\NWTDBGAY\HGRQFDCD")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/grm188r61a226me15d/murata-manufacturing?region=nac"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61A226ME15-02A.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.8mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "81-GRM188R61A226ME5D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GRM188R61A226ME15D?qs=eeBpzGFlv%252B8DV%2FrilzyhAw%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R8" ("R8"); Footprint = "RES0402L"; UniqueID = "\BDKYNOJZ\OXHHQPKW\LTNBKWTT" ("\BDKYNOJZ\OXHHQPKW\LTNBKWTT")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "RC0201FR-7D1ML"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/rc0201fr-7d1ml/yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "http://www.yageo.com/documents/recent/PYu-RC0201_51_RoHS_L_8.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.26mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Yageo Group"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0201FR-7D1ML"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "603-RC0201FR-7D1ML"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/YAGEO/RC0201FR-7D1ML?qs=NgbZBzc1CyEo5FlGf5N0Ug%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1MR"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R9" ("R9"); Footprint = "RES0402L"; UniqueID = "\BDKYNOJZ\OXHHQPKW\RFMYGTKK" ("\BDKYNOJZ\OXHHQPKW\RFMYGTKK")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "RC0201FR-0710ML"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/rc0201fr-0710ml/yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "http://www.yageo.com/documents/recent/PYu-RC0201_51_RoHS_L_8.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.26mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "KEMET"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0201FR-0710ML"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "603-RC0201FR-0710ML"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.com/Search/Refine.aspx?Keyword=603-RC0201FR-0710ML"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10MR"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D9" ("D8"); Footprint = "PESD5V0S1BL315"; UniqueID = "\BDKYNOJZ\NSSIKPVD\KKRHIXKM" ("\BDKYNOJZ\NSSIKPVD\KKRHIXKM")
+Change component parameters (AddParameter): Name = "ALT Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ALT Manufacturers Part Number"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 1"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 1 Price"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 2"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 2 Price"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 3"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 3 Price"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Nexperia"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturers Part Number"; Value = "PESD12VS1UL,315"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Mouser"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 2"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "771-PESD12VS1UL315"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 2"; Value = "1727-4184-1-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "D10" ("D9"); Footprint = "PESD5V0S1BL315"; UniqueID = "\BDKYNOJZ\NSSIKPVD\EQSOIRHZ" ("\BDKYNOJZ\NSSIKPVD\EQSOIRHZ")
+Change component parameters (AddParameter): Name = "ALT Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ALT Manufacturers Part Number"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 1"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 1 Price"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 2"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 2 Price"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 3"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor 3 Price"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Nexperia"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturers Part Number"; Value = "PESD12VS1UL,315"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Mouser"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 2"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "771-PESD12VS1UL315"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 2"; Value = "1727-4184-1-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R5" ("R5"); Footprint = "RESC2012X60N"; UniqueID = "\BDKYNOJZ\GDXPJNDM" ("\BDKYNOJZ\GDXPJNDM")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "ERA-3AEB124V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/era3aeb124v/panasonic?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.55mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Panasonic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ERA-3AEB124V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "667-ERA-3AEB124V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB124V?qs=nho8PGNfA6pExpKvM%2FJG7g%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "120kR"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R7" ("R7"); Footprint = "RES0402L"; UniqueID = "\BDKYNOJZ\OXHHQPKW\CUTTTMWA" ("\BDKYNOJZ\OXHHQPKW\CUTTTMWA")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.vishay.com/docs/20035/dcrcwe3.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "DigiKey Link"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402220KJNED/1177624"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Composition"; Value = "Thick Film"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device Package"; Value = "0402 (1005 Metric)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Features"; Value = "Automotive AEC-Q200"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height - Seated (Max)"; Value = "0.016" (0.40mm)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LastUpdated"; Value = "09/02/2024 20:29:23"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lifecycle Status"; Value = "Active"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Vishay Dale"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Minimum Order"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Terminations"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Operating Temperature"; Value = "-55°C ~ 155°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package / Case"; Value = "0402 (1005 Metric)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "CutTape"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part Number"; Value = "CRCW0402220KJNED"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartId"; Value = "19776"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power (Watts)"; Value = "0.063W, 1/16W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "0.01"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ratings"; Value = "AEC-Q200"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Resistance"; Value = "220 kOhms"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "CRCW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Size / Dimension"; Value = "0.039" L x 0.020" W (1.00mm x 0.50mm)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "DigiKey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Device Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "541-220KJCT-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Temperature Coefficient"; Value = "±200ppm/°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "220 kOhms"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C50" ("C28"); Footprint = "7343-31"; UniqueID = "\BDKYNOJZ\VNAPLJUM\JWKDITJY\NWTDBGAY\KKFZBXYK" ("\BDKYNOJZ\VNAPLJUM\JWKDITJY\NWTDBGAY\KKFZBXYK")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/grm188r61a226me15d/murata-manufacturing?region=nac"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61A226ME15-02A.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.8mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "81-GRM188R61A226ME5D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GRM188R61A226ME15D?qs=eeBpzGFlv%252B8DV%2FrilzyhAw%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C52" ("C30"); Footprint = "CAPC1005X70N"; UniqueID = "\BDKYNOJZ\VNAPLJUM\JWKDITJY\SPIMNRYL" ("\BDKYNOJZ\VNAPLJUM\JWKDITJY\SPIMNRYL")
+Change component parameters (AddParameter): Name = "Capacitance"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Imperial)"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case Code (Metric)"; Value = "1005"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Category 1"; Value = "Ceramic Capacitors"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.ciiva.com/129/grm155r71c104ka88-01-129739.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.ciiva.com/129/grm155r71c104ka88-01-129739.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.ciiva.com/129/grm155r71c104ka88-01-129740.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.ciiva.com/129/grm155r71c104ka88-01-129740.pdf?src-supplier=Digi-Key"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.ciiva.com/29199/454098-da-01-en-vs-kondensator-0402-29199799.pdf?src-supplier=Conrad"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.ciiva.com/29199/454098-da-01-en-vs-kondensator-0402-29199799.pdf?src-supplier=Conrad"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.ciiva.com/7937/4360-7937615.pdf?src-supplier=Element14"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.ciiva.com/7937/4360-7937615.pdf?src-supplier=Element14"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.ciiva.com/14116/grmseries-highdielectrictype-eng-14116878.pdf?src-supplier=Distrelec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.ciiva.com/14116/grmseries-highdielectrictype-eng-14116878.pdf?src-supplier=Distrelec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6Description"; Value = "https://datasheet.ciiva.com/14103/grmseries-highdielectrictype-eng-14103750.pdf?src-supplier=Distrelec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink6URL"; Value = "https://datasheet.ciiva.com/14103/grmseries-highdielectrictype-eng-14103750.pdf?src-supplier=Distrelec"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7Description"; Value = "https://datasheet.ciiva.com/28534/4360-28534127.pdf?src-supplier=Element14"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink7URL"; Value = "https://datasheet.ciiva.com/28534/4360-28534127.pdf?src-supplier=Element14"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink8Description"; Value = "https://datasheet.ciiva.com/28534/4360-28534133.pdf?src-supplier=Element14"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink8URL"; Value = "https://datasheet.ciiva.com/28534/4360-28534133.pdf?src-supplier=Element14"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Depth"; Value = "0.5mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Description 1"; Value = "0402 0.1 uF 16V ±10 % Tolerance X7R SMT Multilayer Ceramic Capacitor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Dielectric Material"; Value = "Ceramic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "0.5mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Lead Free"; Value = "Lead Free"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Length"; Value = "1mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer 1"; Value = "Murata"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number 1"; Value = "GRM155R71C104KA88D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CC0402KRX7R7BB104"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Material"; Value = "Ceramic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Pins"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "C0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package Quantity"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pricing 1"; Value = "1=0,1, 10=0,017, 50=0,017, 100=0,01, 1000=0,008, 10000=0,005 (USD)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Reach SVHC Compliant"; Value = "Unknown"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS 1"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = "Yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Series"; Value = "GRM"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Stock 1"; Value = "7816691"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier 1"; Value = "Mouser"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part Number 1"; Value = "81-GRM155R71C104KA88"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "SMD/SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Thickness"; Value = "0.022inch"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = "16V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "16V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating (DC)"; Value = "16V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Width"; Value = "0.02inch"; VariantName = "[No Variations]"
+Added Component: Designator=C44(GRM18x)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/grm188r61a226me15d/murata-manufacturing?region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61A226ME15-02A.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.8mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "81-GRM188R61A226ME5D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GRM188R61A226ME15D?qs=eeBpzGFlv%252B8DV%2FrilzyhAw%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C45(CAPC1608X90N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "GRM188R61A106MAALJ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/grm188r61a106maalj/murata-manufacturing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://psearch.en.murata.com/capacitor/product/GRM188R61A106MAAL%23.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.9mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "GRM188R61A106MAALJ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "81-GRM188R61A106MALJ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GRM188R61A106MAALJ?qs=hNud%2FORuBR0Lq8imX%2F1lYQ%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF"; VariantName = "[No Variations]"
+Added Component: Designator=C46(GRM18x)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/grm188r61a226me15d/murata-manufacturing?region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61A226ME15-02A.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.8mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "81-GRM188R61A226ME5D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GRM188R61A226ME15D?qs=eeBpzGFlv%252B8DV%2FrilzyhAw%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C48(GRM18x)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/grm188r61a226me15d/murata-manufacturing?region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61A226ME15-02A.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.8mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "GRM188R61A226ME15D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "81-GRM188R61A226ME5D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Murata-Electronics/GRM188R61A226ME15D?qs=eeBpzGFlv%252B8DV%2FrilzyhAw%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=L4(IND 0806_2016)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://search.murata.co.jp/Ceramy/image/img/P02/J(E)TE243A-0006.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DigiKey Link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.digikey.com/en/products/detail/murata-electronics/DFE201612E-R47M-P2/9815903"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating (Amps)"; Value = "4.5 A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DC Resistance (DCR)"; Value = "26mOhm Max"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device Package"; Value = "0806 (2016 Metric)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height - Seated (Max)"; Value = "0.047" (1.20mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Inductance"; Value = "470 nH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Inductance Frequency - Test"; Value = "1 MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LastUpdated"; Value = "05/04/2026 20:52:18"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lifecycle Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Material - Core"; Value = "Metal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Minimum Order"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-40°C ~ 125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "0806 (2016 Metric)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "TapeAndReel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "DFE201612E-R47M=P2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartId"; Value = "5555"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "0.10"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "DFE201612E"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shielding"; Value = "Shielded"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Size / Dimension"; Value = "0.079" L x 0.063" W (2.00mm x 1.60mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "0806"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "490-DFE201612E-R47M=P2CT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Drum Core, Wirewound"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470 nH"; VariantName = "[No Variations]"
+Added Component: Designator=O17(SMT-JUMPER_3_2-NCLEFT_TRACE_SILK)
+Add component (AddParameter): Name = "DeviceName"; Value = "_SILK"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DeviceSetName"; Value = "JUMPER-SMT_3_2-NC_TRACE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "GateName_1"; Value = "G$1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LibraryName"; Value = "SparkFun-Jumpers"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SymbolName_1"; Value = "SMT-JUMPER_3_2-NC_TRACE"; VariantName = "[No Variations]"
+Added Component: Designator=R64(RES 0402_1005)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773272&DocType=DS&DocLang=English"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DigiKey Link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.digikey.com/en/products/detail/te-connectivity-passive-product/RP73PF1E124KBTDF/8251842"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Composition"; Value = "Thin Film"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device Package"; Value = "0402 (1005 Metric)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height - Seated (Max)"; Value = "0.014" (0.35mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LastUpdated"; Value = "09/02/2024 20:28:38"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lifecycle Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TE Connectivity Passive Product"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Minimum Order"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Terminations"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-55°C ~ 155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "0402 (1005 Metric)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "TapeAndReel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "RP73PF1E124KBTDF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartId"; Value = "74951"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power (Watts)"; Value = "0.063W, 1/16W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "0.10"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistance"; Value = "124 kOhms"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "RP73, Holsworthy"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Size / Dimension"; Value = "0.039" L x 0.020" W (1.00mm x 0.50mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "1712-RP73PF1E124KBTDFCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature Coefficient"; Value = "±25ppm/°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±0.1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "124 kOhms"; VariantName = "[No Variations]"
+Added Component: Designator=R66(RESC0603X26N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "RC0201FR-7D1ML"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/rc0201fr-7d1ml/yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "http://www.yageo.com/documents/recent/PYu-RC0201_51_RoHS_L_8.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.26mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Yageo Group"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "RC0201FR-7D1ML"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "603-RC0201FR-7D1ML"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/YAGEO/RC0201FR-7D1ML?qs=NgbZBzc1CyEo5FlGf5N0Ug%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1MR"; VariantName = "[No Variations]"
+Added Component: Designator=R67(RES 0402_1005)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_11.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "DigiKey Link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.digikey.com/en/products/detail/yageo/RT0402BRD0720KL/1069122"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Composition"; Value = "Thin Film"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device Package"; Value = "0402 (1005 Metric)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height - Seated (Max)"; Value = "0.014" (0.35mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LastUpdated"; Value = "06/04/2026 19:41:13"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lifecycle Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Minimum Order"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Terminations"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-55°C ~ 155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "0402 (1005 Metric)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "TapeAndReel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "RT0402BRD0720KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartId"; Value = "6068"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power (Watts)"; Value = "0.063W, 1/16W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "0.04"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistance"; Value = "20 kOhms"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "RT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Size / Dimension"; Value = "0.039" L x 0.020" W (1.00mm x 0.50mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "YAG1388CT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature Coefficient"; Value = "±25ppm/°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±0.1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "20 kOhms"; VariantName = "[No Variations]"
+Added Component: Designator=U12(TPS63802DLAT)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "TPS63802DLAT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/tps63802dlat/texas-instruments.html?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.ti.com/lit/gpn/TPS63802"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "TPS63802DLAT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "595-TPS63802DLAT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS63802DLAT?qs=9r4v7xj2LnmaSyyQsA%2FrUA%3D%3D"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VSYS_EN Pin=C41-1
+Added Pin To Net: NetName=GND Pin=C41-2
+Added Pin To Net: NetName=GND Pin=C42-1
+Added Pin To Net: NetName=VSENS_2 Pin=C42-2
+Added Pin To Net: NetName=GND Pin=C44-1
+Added Pin To Net: NetName=VSENS_2 Pin=C44-2
+Added Pin To Net: NetName=VSYS Pin=C45-1
+Added Pin To Net: NetName=PGND1 Pin=C45-2
+Added Pin To Net: NetName=PGND1 Pin=C46-1
+Added Pin To Net: NetName=VBAT Pin=C46-2
+Added Pin To Net: NetName=PGND1 Pin=C48-1
+Added Pin To Net: NetName=VSYS Pin=C48-2
+Added Pin To Net: NetName=GND Pin=C50-1
+Added Pin To Net: NetName=VSAT Pin=C50-2
+Added Pin To Net: NetName=GND Pin=C51-1
+Added Pin To Net: NetName=VBAT Pin=C51-2
+Added Pin To Net: NetName=VSAT Pin=C52-1
+Added Pin To Net: NetName=GND Pin=C52-2
+Added Pin To Net: NetName=GND Pin=C53-1
+Added Pin To Net: NetName=GND Pin=J8-1
+Added Pin To Net: NetName=EXT_SDA Pin=J8-2
+Added Pin To Net: NetName=EXT_SCL Pin=J8-3
+Added Pin To Net: NetName=VSYS Pin=J8-4
+Added Pin To Net: NetName=VSAT Pin=O10-1
+Added Pin To Net: NetName=SAT_EN Pin=O12-1
+Added Pin To Net: NetName=VSAT Pin=O15-1
+Added Pin To Net: NetName=NetJ12_1 Pin=O15-2
+Added Pin To Net: NetName=VSYS Pin=O17-1
+Added Pin To Net: NetName=VBAT Pin=O17-3
+Added Pin To Net: NetName=GND Pin=R6-1
+Added Pin To Net: NetName=VBAT_SENSE Pin=R6-2
+Added Pin To Net: NetName=VSYS_EN Pin=R8-1
+Added Pin To Net: NetName=VBAT Pin=R8-2
+Added Pin To Net: NetName=VSENS_2 Pin=R50-1
+Added Pin To Net: NetName=GPS_NRST Pin=R50-2
+Added Pin To Net: NetName=VSAT Pin=R64-1
+Added Pin To Net: NetName=GND Pin=R66-1
+Added Pin To Net: NetName=GND Pin=R67-2
+Added Pin To Net: NetName=SAT_EN Pin=U12-1
+Added Pin To Net: NetName=GND Pin=U12-3
+Added Pin To Net: NetName=VSAT Pin=U12-6
+Added Pin To Net: NetName=GND Pin=U12-8
+Added Pin To Net: NetName=VBAT Pin=U12-10
+Added Pin To Net: NetName=NetC1_1 Pin=C1-1
+Added Pin To Net: NetName=NetC1_1 Pin=O17-2
+Added Pin To Net: NetName=NetC1_1 Pin=Q3-2
+Added Pin To Net: NetName=NetC1_1 Pin=SW1-1
+Added Net: Name=NetC1_1
+Added Pin To Net: NetName=NetL4_1 Pin=L4-1
+Added Pin To Net: NetName=NetL4_1 Pin=U12-9
+Added Net: Name=NetL4_1
+Added Pin To Net: NetName=NetL4_2 Pin=L4-2
+Added Pin To Net: NetName=NetL4_2 Pin=U12-7
+Added Net: Name=NetL4_2
+Added Pin To Net: NetName=NetO10_2 Pin=O10-2
+Added Pin To Net: NetName=NetO10_2 Pin=R48-2
+Added Net: Name=NetO10_2
+Added Pin To Net: NetName=NetO12_2 Pin=O12-2
+Added Pin To Net: NetName=NetO12_2 Pin=U11-15
+Added Pin To Net: NetName=NetO12_2 Pin=U11-15
+Added Net: Name=NetO12_2
+Added Pin To Net: NetName=NetR64_2 Pin=R64-2
+Added Pin To Net: NetName=NetR64_2 Pin=R67-1
+Added Pin To Net: NetName=NetR64_2 Pin=U12-4
+Added Net: Name=NetR64_2
+Added Pin To Net: NetName=SAT_REG_MODE Pin=R66-2
+Added Pin To Net: NetName=SAT_REG_MODE Pin=U2-15
+Added Pin To Net: NetName=SAT_REG_MODE Pin=U12-2
+Added Net: Name=SAT_REG_MODE
+Change Class Name : Old Net Name=C41_Nets New Net Name=C46_Nets
+Change Class Name : Old Net Name=C42_Nets New Net Name=C48_Nets
+Change Class Name : Old Net Name=C50_Nets New Net Name=C51_Nets
+Change Class Name : Old Net Name=R8_Nets New Net Name=C41_Nets
+Change Class Name : Old Net Name=U14_Nets New Net Name=U12_Nets
+Added Class: Name=U_TPS63802DLAR_3V6
+Added Class: Name=C42_Nets
+Added Class: Name=C44_Nets
+Added Class: Name=C45_Nets
+Added Class: Name=C50_Nets
+Added Class: Name=L4_Nets
+Added Class: Name=O17_Nets
+Added Class: Name=R8_Nets
+Added Class: Name=R64_Nets
+Added Class: Name=R66_Nets
+Added Class: Name=R67_Nets
+Added Member To Class: ClassName=Power Member=Component C41 (C26) GCM188R71C105KA64D
+Added Member To Class: ClassName=SAM-M10Q Member=Component C42 (C2) GRM188R61A106MAALJ
+Added Member To Class: ClassName=SAM-M10Q Member=Component C44 (C3) GRM188R61A226ME15D
+Added Member To Class: ClassName=TPS63901 3V3&2V3 Member=Component C45 (C4) GRM188R61A106MAALJ
+Added Member To Class: ClassName=TPS63901 3V3&2V3 Member=Component C46 (C2) GRM188R61A226ME15D
+Added Member To Class: ClassName=TPS63901 3V3&2V3 Member=Component C48 (C3) GRM188R61A226ME15D
+Added Member To Class: ClassName=KIM2 Member=Component C52 (C30) GRM155R71C104KA88D
+Added Member To Class: ClassName=KIM2 Member=Component C53 (C31) GRM188R61A226ME15D
+Added Member To Class: ClassName=Satellite Member=Component L3 (L2) LQW18AN18NG8ZD
+Added Member To Class: ClassName=Power Member=Component O17 (O16) NC-Left
+Added Member To Class: ClassName=SAM-M10Q Member=Component R50 (R6) ERJ-PA2F1003X
+Added Member To Class: ClassName=U_linkit-v4 Member=Component R62 (R49) 4.7K 0201 1% 100PPM
+Added Member To Class: ClassName=C52_Nets Member=Wire GND
+Added Member To Class: ClassName=C53_Nets Member=Wire GND
+Added Member To Class: ClassName=U12_Nets Member=Wire GND
+Added Member To Class: ClassName=R50_Nets Member=Wire GPS_NRST
+Added Member To Class: ClassName=C1_Nets Member=Wire NetC1_1
+Added Member To Class: ClassName=Power_Nets Member=Wire NetC1_1
+Added Member To Class: ClassName=Q3_Nets Member=Wire NetC1_1
+Added Member To Class: ClassName=SW1_Nets Member=Wire NetC1_1
+Added Member To Class: ClassName=U12_Nets Member=Wire NetL4_1
+Added Member To Class: ClassName=U12_Nets Member=Wire NetL4_2
+Added Member To Class: ClassName=O10_Nets Member=Wire NetO10_2
+Added Member To Class: ClassName=R48_Nets Member=Wire NetO10_2
+Added Member To Class: ClassName=O12_Nets Member=Wire NetO12_2
+Added Member To Class: ClassName=U11_Nets Member=Wire NetO12_2
+Added Member To Class: ClassName=U12_Nets Member=Wire NetR64_2
+Added Member To Class: ClassName=U2_Nets Member=Wire SAT_REG_MODE
+Added Member To Class: ClassName=U12_Nets Member=Wire SAT_REG_MODE
+Added Member To Class: ClassName=C52_Nets Member=Wire VSAT
+Added Member To Class: ClassName=R50_Nets Member=Wire VSENS_2

@@ -1,0 +1,44 @@
+Removed Pin From Net: NetName=GND Pin=FB2-2
+Removed Pin From Net: NetName=GND Pin=FB4-2
+Removed Pin From Net: NetName=GND Pin=FB6-2
+Removed Member From Class: ClassName=BQ51003YFPT WirelessCharger Member=FB2
+Removed Member From Class: ClassName=TPS63901 3V3&2V3 Member=FB4
+Removed Member From Class: ClassName=Power Member=FB6
+Removed Member From Class: ClassName=C45_Nets Member=PGND1
+Removed Member From Class: ClassName=C46_Nets Member=PGND1
+Removed Member From Class: ClassName=C48_Nets Member=PGND1
+Removed Member From Class: ClassName=R45_Nets Member=PGND1
+Removed Member From Class: ClassName=R46_Nets Member=PGND1
+Removed Member From Class: ClassName=R47_Nets Member=PGND1
+Removed Member From Class: ClassName=U10_Nets Member=PGND1
+Removed Member From Class: ClassName=U7_Nets Member=PGND3
+Removed Member From Class: ClassName=C2_Nets Member=PGND4
+Removed Member From Class: ClassName=C58_Nets Member=PGND4
+Removed Member From Class: ClassName=Power_Nets Member=PGND4
+Removed Member From Class: ClassName=U1_Nets Member=PGND4
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C45-2
+Added Pin To Net: NetName=GND Pin=C46-1
+Added Pin To Net: NetName=GND Pin=C48-1
+Added Pin To Net: NetName=GND Pin=C58-2
+Added Pin To Net: NetName=GND Pin=R45-2
+Added Pin To Net: NetName=GND Pin=R46-2
+Added Pin To Net: NetName=GND Pin=R47-1
+Added Pin To Net: NetName=GND Pin=U1-4
+Added Pin To Net: NetName=GND Pin=U1-9
+Added Pin To Net: NetName=GND Pin=U7-A1
+Added Pin To Net: NetName=GND Pin=U7-A2
+Added Pin To Net: NetName=GND Pin=U7-A3
+Added Pin To Net: NetName=GND Pin=U7-A4
+Added Pin To Net: NetName=GND Pin=U10-B1
+Added Pin To Net: NetName=GND Pin=U10-C1
+Added Member To Class: ClassName=C2_Nets Member=Wire GND
+Added Member To Class: ClassName=C45_Nets Member=Wire GND
+Added Member To Class: ClassName=C46_Nets Member=Wire GND
+Added Member To Class: ClassName=C48_Nets Member=Wire GND
+Added Member To Class: ClassName=C58_Nets Member=Wire GND
+Added Member To Class: ClassName=R45_Nets Member=Wire GND
+Added Member To Class: ClassName=R46_Nets Member=Wire GND
+Added Member To Class: ClassName=R47_Nets Member=Wire GND
+Added Member To Class: ClassName=U1_Nets Member=Wire GND
+Added Member To Class: ClassName=U10_Nets Member=Wire GND
