@@ -59,12 +59,26 @@ OutputEnabled2_OutputMedium3=1
 OutputEnabled2_OutputMedium4=0
 OutputDefault2=0
 PageOptions2=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
-Configuration2_Name1=General
-Configuration2_Item1=TemplateFilename=BOM_Template_Single_Supplier_Arribada.xlsx
+Configuration2_Name1=ColumnNameFormat
+Configuration2_Item1=CaptionAsName
+Configuration2_Name2=General
+Configuration2_Item2=OpenExported=False|AddToProject=False|ReportBOMViolationsInMessages=False|ForceFit=False|NotFitted=False|Database=False|DatabasePriority=False|IncludePcbData=False|IncludeVaultData=False|IncludeCloudData=False|IncludeDocumentData=True|IncludeAlternatives=False|ShowExportOptions=True|TemplateFilename=C:\Users\fourn\Altium\AD25\Templates\BOM_Template_Single_Supplier_Arribada.xlsx|TemplateVaultGuid=|TemplateItemGuid=|TemplateRevisionGuid=|BatchMode=2|FormWidth=1200|FormHeight=710|SupplierProdQty=1|SupplierAutoQty=False|SupplierUseCachedPricing=False|SupplierCurrency=USD|SolutionsPerItem=1|SuppliersPerSolution=1|ViewType=0|BomSetName=
+Configuration2_Name3=GroupOrder
+Configuration2_Item3=
+Configuration2_Name4=SortOrder
+Configuration2_Item4=Designator=Up
+Configuration2_Name5=VisibleOrder
+Configuration2_Item5=Line #=54|Comment=254|Description=478|Designator=351|Quantity=66|Manufacturer 1=147|Manufacturer Part Number 1=170|Manufacturer Lifecycle 1=146|Supplier 1=74|Supplier Part Number 1=142|Supplier Unit Price 1=126|Supplier Subtotal 1=120
+Configuration2_Name6=VisibleOrder_Base
+Configuration2_Item6=Line #=54|Comment=254|Description=478|Designator=351|Quantity=66|Manufacturer 1=147|Manufacturer Part Number 1=170|Manufacturer Lifecycle 1=146|Supplier 1=74|Supplier Part Number 1=142|Supplier Unit Price 1=126|Supplier Subtotal 1=120
+Configuration2_Name7=VisibleOrder_Consolidated
+Configuration2_Item7=Line #=100|Comment=100|Description=100|Designator=100|Quantity=100|Manufacturer 1=147|Manufacturer Part Number 1=170|Manufacturer Lifecycle 1=146|Supplier 1=74|Supplier Part Number 1=142|Supplier Unit Price 1=126|Supplier Subtotal 1=120|Quantity@linkit-v4-hw-kim=100|Price@linkit-v4-hw-kim=100|Quantity@linkit-v4-hw-SMD=100|Price@linkit-v4-hw-SMD=100
+Configuration2_Name8=VisibleOrder_Flat
+Configuration2_Item8=Line #=54|Description=100|Designator=78|Comment=100|DesignItemId=100|DeviceName=87|Manufacturer 1=147|Manufacturer Part Number 1=170|Manufacturer Lifecycle 1=146|Supplier 1=74|Supplier Part Number 1=142|Supplier Unit Price 1=126|Supplier Subtotal 1=120
 OutputType3=Board Stack Report
 OutputName3=Report Board Stack
 OutputCategory3=Fabrication
-OutputDocumentPath3=linkit-v4-0.3_6layers_kimonly.PcbDoc
+OutputDocumentPath3=linkit-v4-1.0.PcbDoc
 OutputVariantName3=
 OutputEnabled3=1
 OutputEnabled3_OutputMedium1=0
@@ -78,7 +92,7 @@ Configuration3_Item1=Record=LayerStackReportView|Units=Imperial|ColumnsCount=20|
 OutputType4=Final
 OutputName4=Final Artwork Prints
 OutputCategory4=Fabrication
-OutputDocumentPath4=linkit-v4-0.3_6layers_kimonly.PcbDoc
+OutputDocumentPath4=linkit-v4-1.0.PcbDoc
 OutputVariantName4=
 OutputEnabled4=0
 OutputEnabled4_OutputMedium1=0
@@ -2161,7 +2175,7 @@ PcbPrintPreferences4=
 OutputType5=Gerber
 OutputName5=Gerber Files
 OutputCategory5=Fabrication
-OutputDocumentPath5=linkit-v4-0.3_6layers_kimonly.PcbDoc
+OutputDocumentPath5=linkit-v4-1.0.PcbDoc
 OutputVariantName5=linkit-v4-hw-kim
 OutputEnabled5=0
 OutputEnabled5_OutputMedium1=0
@@ -2174,7 +2188,7 @@ Configuration5_Item1=AddToAllLayerClasses.Set= |AddToAllPlots.Set=SerializeLayer
 OutputType6=NC Drill
 OutputName6=NC Drill Files
 OutputCategory6=Fabrication
-OutputDocumentPath6=linkit-v4-0.3_6layers_kimonly.PcbDoc
+OutputDocumentPath6=linkit-v4-1.0.PcbDoc
 OutputVariantName6=
 OutputEnabled6=0
 OutputEnabled6_OutputMedium1=0
@@ -2187,7 +2201,7 @@ Configuration6_Item1=BoardEdgeRoutToolDia=2000000|GenerateBoardEdgeRout=False|Ge
 OutputType7=Board Stack Report
 OutputName7=Copy of Report Board Stack
 OutputCategory7=Fabrication
-OutputDocumentPath7=linkit-v4-0.3_6layers_kimonly.PcbDoc
+OutputDocumentPath7=linkit-v4-1.0.PcbDoc
 OutputVariantName7=
 OutputEnabled7=0
 OutputEnabled7_OutputMedium1=0
@@ -2201,7 +2215,7 @@ Configuration7_Item1=Record=LayerStackReportView|Units=Imperial|ColumnsCount=4|C
 OutputType8=Pick Place
 OutputName8=Generates pick and place files
 OutputCategory8=Assembly
-OutputDocumentPath8=linkit-v4-0.3_6layers_kimonly.PcbDoc
+OutputDocumentPath8=linkit-v4-1.0.PcbDoc
 OutputVariantName8=
 OutputEnabled8=0
 OutputEnabled8_OutputMedium1=0
@@ -2240,9 +2254,9 @@ ShowComponentParameters2=1
 GlobalBookmarks2=0
 PDFACompliance2=Disabled
 PDFVersion2=Default
-OutputFilePath3=C:\Users\fourn\Altium\AD25\Projects\Arribada\linkit-v4-hw\Project Outputs for linkit-v4-hw\
+OutputFilePath3=C:\Users\fourn\Altium\AD25\Projects\Arribada\linkit-v4-kim-hw\Project Outputs for linkit-v4-hw-kim\
 ReleaseManaged3=1
-OutputBasePath3=Project Outputs for linkit-v4-hw
+OutputBasePath3=Project Outputs for linkit-v4-hw-kim
 OutputPathMedia3=
 OutputPathMediaValue3=
 OutputPathOutputer3=[Output Type]
@@ -2255,7 +2269,7 @@ OutputFileNameSpecial3=
 OpenOutput3=1
 OutputFilePath4=
 ReleaseManaged4=1
-OutputBasePath4=Project Outputs for linkit-v4-hw
+OutputBasePath4=Project Outputs for linkit-v4-hw-kim
 OutputPathMedia4=
 OutputPathMediaValue4=
 OutputPathOutputer4=[Output Type]
@@ -2294,7 +2308,7 @@ WmvQuality4=80
 [GeneratedFilesSettings]
 RelativeOutputPath2=C:\Users\fourn\Altium\AD25\Projects\Arribada\linkit-v4-hw\.PDF
 OpenOutputs2=1
-RelativeOutputPath3=C:\Users\fourn\Altium\AD25\Projects\Arribada\linkit-v4-hw\Project Outputs for linkit-v4-hw\
+RelativeOutputPath3=C:\Users\fourn\Altium\AD25\Projects\Arribada\linkit-v4-kim-hw\Project Outputs for linkit-v4-hw-kim\
 OpenOutputs3=1
 AddToProject3=1
 TimestampFolder3=0
